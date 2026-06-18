@@ -41,10 +41,14 @@ The application starts on port 8080 by default.
 Send a chat message via the `/chat` endpoint:
 
 ```bash
-curl "http://localhost:8080/chat?message=What is Spring AI?"
+curl -X POST http://localhost:8080/chat \
+  -H "Content-Type: application/json" \
+  -d '{"message": "What is Spring AI?"}'
 ```
 
-If no message parameter is provided, it defaults to "Tell me a joke".
+If no message is provided (or the body is empty), it defaults to "Tell me a joke".
+
+**Note:** The message is limited to 1000 characters to prevent excessive token usage.
 
 ## Configuration
 
