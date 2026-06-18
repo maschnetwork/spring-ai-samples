@@ -27,6 +27,7 @@
 
     <modules>
         <module>mcp-code-mode</module>
+        <module>bedrock-chat</module>
     </modules>
 
     <repositories>
